@@ -1,0 +1,46 @@
+:root {
+  --bg: #0e1522;
+  --panel: #141c2b;
+  --border: #263044;
+  --text: #e8ecf3;
+  --muted: #9aa5b8;
+  --accent: #257de0;
+  color-scheme: dark;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  color: var(--text);
+  background: var(--bg);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+button,
+select {
+  font: inherit;
+  font-size: 13px;
+  color: var(--text);
+  background: #1e2738;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 4px 10px;
+  cursor: pointer;
+}
+button:hover,
+select:hover {
+  border-color: #3a4763;
+}
+button.active {
+  background: var(--accent);
+  border-color: var(--accent);
+}
+button:focus-visible,
+select:focus-visible,
+input:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}

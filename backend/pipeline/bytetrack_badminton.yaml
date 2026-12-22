@@ -1,0 +1,14 @@
+# ByteTrack tuned for singles badminton from a fixed elevated camera.
+# Changes from Ultralytics defaults (bytetrack.yaml) and why:
+#  - track_low_thresh 0.1: keep matching weak detections of the small far-court player.
+#  - new_track_thresh 0.4: only confident detections may start a new ID (fewer spurious IDs).
+#  - track_buffer 90: keep a lost player's ID for 3 s at 30 fps (lunges, jumps, blur).
+#  - match_thresh 0.9: tolerate larger frame-to-frame jumps of small boxes.
+# Identity across camera cuts and end changes is handled by pipeline/identify.py, not here.
+tracker_type: bytetrack
+track_high_thresh: 0.25
+track_low_thresh: 0.1
+new_track_thresh: 0.4
+track_buffer: 90
+match_thresh: 0.9
+fuse_score: True

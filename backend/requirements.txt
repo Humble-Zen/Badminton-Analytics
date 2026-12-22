@@ -1,0 +1,10 @@
+# Install PyTorch first, matched to your GPU (RTX 50-series needs CUDA 12.8+ builds):
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu128
+ultralytics>=8.3
+opencv-python>=4.9
+numpy>=1.26
+lap>=0.5.12  # ByteTrack's assignment solver; Ultralytics otherwise installs it on first use
+matplotlib>=3.8  # metrics charts (trails, heatmaps)
+imageio-ffmpeg>=0.5  # bundled ffmpeg: checks and converts uploaded videos
+fastapi>=0.115  # API for the viewer
+uvicorn[standard]>=0.30
