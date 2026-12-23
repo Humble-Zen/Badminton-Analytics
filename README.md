@@ -3,6 +3,27 @@
 Analyse a recorded singles match from a fixed, elevated camera: track both players,
 map them to court coordinates, replay their movement on a 3D court, and keep coach notes.
 
+![3D replay of a rally running in step with the match video](docs/media/replay.gif)
+
+The 3D replay runs in step with the match video: each player's position on court, a 5-second trail,
+their base position, and live distance, speed and court zone.
+
+## In action
+
+**Analysis.** The top view with the heatmap, base and footwork overlays (arrow width is the share of
+movements to each corner), then a jump to the next rally from the rally list.
+
+![Top view with heatmap, base and footwork overlays, then jumping to the next rally](docs/media/analysis.gif)
+
+**Uploading a video.** No account needed: choose a clip of up to 3 minutes, click the four outer court
+corners (the court model is drawn as soon as all four are placed, and corners can be dragged), and the
+analysis starts. The result stays on a private link for 7 days.
+
+![Uploading a clip, marking the court corners and starting the analysis](docs/media/upload.gif)
+
+The GIFs are recorded from the running app. The footage is broadcast video of a professional singles
+match, used only as test material.
+
 ## Status
 
 | Milestone | State |
